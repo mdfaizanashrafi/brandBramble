@@ -1,0 +1,6 @@
+{
+  "name": "BrandBramble",
+  "description": "BrandBramble is an intelligence-led creator partnerships agency helping technology and gaming brands discover relevant creators, build meaningful partnerships, and execute campaigns.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
